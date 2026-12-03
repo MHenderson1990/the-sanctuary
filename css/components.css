@@ -408,29 +408,15 @@ footer::before {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
-  gap: 3rem;
-  margin-bottom: 4rem;
+  grid-template-columns: repeat(3, minmax(180px, auto));
+  justify-content: center;
+  gap: 3rem 6rem;
+  margin-bottom: 3rem;
 }
 
-.footer-brand h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.5rem;
-  color: var(--text-primary);
-  margin-bottom: 0.25rem;
-}
+.footer-col { text-align: center; }
 
-.footer-brand .footer-tagline {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 0.95rem;
-  color: var(--mauve);
-  margin-bottom: 1.2rem;
-}
-
-.footer-brand p { font-size: 0.85rem; line-height: 1.9; margin-bottom: 2rem; max-width: 260px; }
-
-.footer-social { display: flex; gap: 0.75rem; }
+.footer-social { display: flex; justify-content: center; gap: 0.75rem; margin-bottom: 3rem; }
 
 .footer-social a {
   width: 40px; height: 40px;
@@ -462,7 +448,8 @@ footer::before {
 .footer-col h4::after {
   content: '';
   position: absolute;
-  bottom: 0; left: 0;
+  bottom: 0; left: 50%;
+  transform: translateX(-50%);
   width: 20px; height: 1.5px;
   background: var(--mauve);
 }
