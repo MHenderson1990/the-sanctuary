@@ -23,5 +23,11 @@ const POEMS = [
     title: 'The Patriarchy',
     icon: '⛓️',
     audio: 'audio/the-patriarchy.mp3'
+  },
+  {
+    id: 'obsessive-thoughts-of-a-waterbearer',
+    title: 'obsessive thoughts of a waterbearer',
+    icon: '🌊',
+    audio: 'audio/obsessive-thoughts-of-a-waterbearer.mp3'
   }
 ];
