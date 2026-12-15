@@ -13,12 +13,15 @@ function getTag(item, tag) {
   return m[1].replace(/^<!\[CDATA\[|\]\]>$/g, '').trim();
 }
 
-// Strip HTML tags and decode the few entities Substack uses
+// Strip HTML tags and decode HTML entities (including numeric ones like &#8217; for ’)
 function toPlainText(html) {
   return html
     .replace(/<[^>]+>/g, ' ')
-    .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&apos;/g, "'")
     .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
     .replace(/\s+/g, ' ')
     .trim();
 }
