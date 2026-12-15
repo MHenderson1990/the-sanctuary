@@ -92,3 +92,21 @@
   border: none;
   border-radius: 16px;
 }
+
+/* ── Home: post on the left, subscribe box on the right ── */
+.home-blog {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 480px);
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+.home-blog .blog-grid { grid-template-columns: 1fr; margin-bottom: 1.5rem; }
+.home-blog .blog-actions { margin-bottom: 0; }
+.home-blog .blog-subscribe { margin: 0; }
+
+/* Stack them on tablets and phones */
+@media (max-width: 860px) {
+  .home-blog { grid-template-columns: 1fr; justify-items: center; gap: 2rem; }
+  .home-blog-post, .home-blog .blog-subscribe { width: 100%; max-width: 480px; }
+}

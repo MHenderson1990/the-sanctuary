@@ -143,15 +143,20 @@
       <h2 class="section-title">Latest from <em>the Blog</em></h2>
 
       <!-- Newest post: filled in by js/blog.js -->
-      <div class="blog-grid" id="homeBlogPosts"></div>
+      <div class="home-blog">
+        <!-- Left: newest post (filled in by js/blog.js) + button -->
+        <div class="home-blog-post">
+          <div class="blog-grid" id="homeBlogPosts"></div>
+          <div class="blog-actions">
+            <a href="https://cocolovethewriter.substack.com" target="_blank" rel="noopener" class="btn-primary">Read the Blog on Substack →</a>
+          </div>
+        </div>
 
-      <div class="blog-actions">
-        <a href="https://cocolovethewriter.substack.com" target="_blank" rel="noopener" class="btn-primary">Read the Blog on Substack →</a>
-      </div>
-
-      <div class="blog-subscribe">
-        <h3 class="blog-subscribe-title">Get new posts <em>in your inbox</em></h3>
-        <iframe src="https://cocolovethewriter.substack.com/embed" title="Subscribe to Coco's Substack" loading="lazy" frameborder="0" scrolling="no"></iframe>
+        <!-- Right: subscribe box -->
+        <div class="blog-subscribe">
+          <h3 class="blog-subscribe-title">Get new posts <em>in your inbox</em></h3>
+          <iframe src="https://cocolovethewriter.substack.com/embed" title="Subscribe to Coco's Substack" loading="lazy" frameborder="0" scrolling="no"></iframe>
+        </div>
       </div>
     </div>
   </section>
