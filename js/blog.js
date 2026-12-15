@@ -50,3 +50,4 @@ async function renderBlogPosts(containerId, limit, fallbackId) {
 }
 
 renderBlogPosts('blogPosts', 6, 'blogFallback');
+renderBlogPosts('homeBlogPosts', 1);
