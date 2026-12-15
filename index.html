@@ -136,31 +136,6 @@
     <button class="btn-primary" onclick="showPage('poetry')">Explore the Poetry</button>
   </div>
 
-  <!-- Latest from the Blog (newest Substack post + subscribe) -->
-  <section class="section section--compact">
-    <div class="section-inner">
-      <div class="section-eyebrow">Coco's Corner</div>
-      <h2 class="section-title">Latest from <em>the Blog</em></h2>
-
-      <!-- Newest post: filled in by js/blog.js -->
-      <div class="home-blog">
-        <!-- Left: newest post (filled in by js/blog.js) + button -->
-        <div class="home-blog-post">
-          <div class="blog-grid" id="homeBlogPosts"></div>
-          <div class="blog-actions">
-            <a href="https://cocolovethewriter.substack.com" target="_blank" rel="noopener" class="btn-primary">Read the Blog on Substack →</a>
-          </div>
-        </div>
-
-        <!-- Right: subscribe box -->
-        <div class="blog-subscribe">
-          <h3 class="blog-subscribe-title">Get new posts <em>in your inbox</em></h3>
-          <iframe src="https://cocolovethewriter.substack.com/embed" title="Subscribe to Coco's Substack" loading="lazy" frameborder="0" scrolling="no"></iframe>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Feature Blocks -->
   <section class="features-section">
     <div class="three-col">
@@ -486,24 +461,28 @@
       <h2 class="section-title">The <em>Blog</em></h2>
       <p class="section-subtitle">Thoughts, tools, and truths for the soul in progress — written on Substack.</p>
 
-      <!-- Latest posts: filled in by js/blog.js from /api/substack -->
-      <div class="blog-grid" id="blogPosts"></div>
+      <div class="blog-layout">
+        <!-- Left: latest posts (filled in by js/blog.js) + button -->
+        <div class="blog-layout-posts">
+          <div class="blog-grid" id="blogPosts"></div>
 
-      <!-- Shown only if the posts can't load -->
-      <div class="coming-soon" id="blogFallback" hidden>
-        <p class="coming-soon-icon">✍🏾</p>
-        <h3 class="coming-soon-title">Read Coco's <em>Latest Posts</em></h3>
-        <p class="coming-soon-text">Coco's writing lives on Substack. Tap below to read every post.</p>
-      </div>
+          <!-- Shown only if the posts can't load -->
+          <div class="coming-soon" id="blogFallback" hidden>
+            <p class="coming-soon-icon">✍🏾</p>
+            <h3 class="coming-soon-title">Read Coco's <em>Latest Posts</em></h3>
+            <p class="coming-soon-text">Coco's writing lives on Substack. Tap below to read every post.</p>
+          </div>
 
-      <div class="blog-actions">
-        <a href="https://cocolovethewriter.substack.com" target="_blank" rel="noopener" class="btn-primary">Read the Blog on Substack →</a>
-      </div>
+          <div class="blog-actions">
+            <a href="https://cocolovethewriter.substack.com" target="_blank" rel="noopener" class="btn-primary">Read the Blog on Substack →</a>
+          </div>
+        </div>
 
-      <!-- Substack subscribe box -->
-      <div class="blog-subscribe">
-        <h3 class="blog-subscribe-title">Get new posts <em>in your inbox</em></h3>
-        <iframe src="https://cocolovethewriter.substack.com/embed" title="Subscribe to Coco's Substack" loading="lazy" frameborder="0" scrolling="no"></iframe>
+        <!-- Right: Substack subscribe box -->
+        <div class="blog-subscribe">
+          <h3 class="blog-subscribe-title">Get new posts <em>in your inbox</em></h3>
+          <iframe src="https://cocolovethewriter.substack.com/embed" title="Subscribe to Coco's Substack" loading="lazy" frameborder="0" scrolling="no"></iframe>
+        </div>
       </div>
     </div>
   </section>
